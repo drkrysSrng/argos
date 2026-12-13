@@ -121,6 +121,13 @@ curl "https://api.hunter.io/v2/domain-search?domain=empresa.com&api_key=TU_API_K
 - Busca perfiles asociados a un email o número de teléfono
 - Interfaz visual con los servicios encontrados
 
+### UserSearch: Plataforma de investigación opcional
+
+- 🔗 [UserSearch](https://usersearch.com/)
+- Investigación de nombres de usuario, correos y teléfonos con fuentes de datos premium integradas en una sola plataforma.
+- Algunas búsquedas de nombres de usuario no requieren cuenta; el acceso completo requiere una cuenta y los datos premium son de pago.
+- Trata las coincidencias como pistas y contrástalas con las fuentes originales.
+
 ### Infoga: Búsqueda de emails expuestos
 
 ```bash

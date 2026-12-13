@@ -57,6 +57,13 @@ python3 sherlock.py username --tor               # Via Tor
 - 🔗 [osint.industries](https://osint.industries)
 - Visual interface showing services linked to an email or phone
 
+### UserSearch: Optional Hosted Research
+
+- 🔗 [UserSearch](https://usersearch.com/)
+- Username, email and phone research with premium data sources integrated in one platform.
+- Some username checks need no account; full platform access requires an account and premium data is paid.
+- Treat returned matches as leads and corroborate them against their original sources.
+
 ### HaveIBeenPwned: Data Breach Check
 
 - 🔗 [haveibeenpwned.com](https://haveibeenpwned.com)
